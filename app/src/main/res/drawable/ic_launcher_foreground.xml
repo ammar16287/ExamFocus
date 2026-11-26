@@ -1,31 +1,33 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Focus ring with a leaf: calm, focused study -->
+<!-- ExamFocus logo mark: a focus-timer ring around an open book.
+     Content stays inside the 66dp adaptive-icon safe zone. -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="108dp"
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
-    <!-- outer ring track -->
+    <!-- ring track -->
     <path
         android:fillColor="#00000000"
-        android:strokeColor="#66FFFFFF"
+        android:strokeColor="#55FFFFFF"
         android:strokeWidth="5"
-        android:pathData="M54,30 a24,24 0 1,1 0,48 a24,24 0 1,1 0,-48" />
-    <!-- progress arc (three quarters) -->
+        android:pathData="M54,32 a22,22 0 1,1 0,44 a22,22 0 1,1 0,-44" />
+    <!-- timer progress -->
     <path
         android:fillColor="#00000000"
         android:strokeColor="#FFFFFFFF"
         android:strokeWidth="5"
         android:strokeLineCap="round"
-        android:pathData="M54,30 A24,24 0 1,1 30,54" />
-    <!-- leaf -->
+        android:pathData="M54,32 A22,22 0 1,1 34.95,43" />
+    <!-- progress head -->
+    <path
+        android:fillColor="#FFFBBF24"
+        android:pathData="M31.35,43 a3.6,3.6 0 1,0 7.2,0 a3.6,3.6 0 1,0 -7.2,0 Z" />
+    <!-- open book -->
     <path
         android:fillColor="#FFFFFFFF"
-        android:pathData="M54,64 C46,60 44,52 48,44 C54,46 60,50 60,57 C60,60 58,62 54,64 Z" />
+        android:pathData="M53,50 C49.5,47.6 45.5,46.6 41.5,47 L41.5,59.5 C45.5,59.1 49.5,60.1 53,62.5 Z" />
     <path
-        android:fillColor="#00000000"
-        android:strokeColor="#FF4F46E5"
-        android:strokeWidth="1.6"
-        android:strokeLineCap="round"
-        android:pathData="M54,63 C52,57 50,52 49,46" />
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M55,50 C58.5,47.6 62.5,46.6 66.5,47 L66.5,59.5 C62.5,59.1 58.5,60.1 55,62.5 Z" />
 </vector>

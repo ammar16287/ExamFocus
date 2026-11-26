@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/logo.svg" width="128" alt="ExamFocus logo"></p>
+
 # Exam-Week Focus Mode (Android)
 
 A calm study timer for exam season. It blocks distracting apps during focus sessions, tracks daily study streaks you can swap with friends, and sends gentle check-ins in the weeks before your exams.
